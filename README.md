@@ -1,6 +1,5 @@
 # Atomic-Red-Team-Project-
-This is step by step instructions on how to Set up Atomic Red Team in your own environment
-This is a test and I am just making a change
+This is step by step instructions on how to Set up Atomic Red Team in your own environment 
 # Atomic Red Team Azure Implementation Guide
 
 ## Table of Contents
